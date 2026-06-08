@@ -1,0 +1,9 @@
+## Data Availability
+
+The redistributable self-collected subset of HW-Dataset has been deposited in Zenodo:
+
+**DOI:** https://doi.org/10.5281/zenodo.20590016
+
+This GitHub repository provides the dataset documentation, category definitions, annotation format, split files, and configuration files used in the associated study.
+
+The complete HW-Dataset used in the manuscript contains images from multiple sources, including selected public HGI-30 images, author-collected real-scene images, and web-collected images. Due to licensing and copyright restrictions, third-party public dataset images and web-collected images without explicit redistribution permission are not redistributed in this repository. Users should obtain those images from their original sources according to their license terms.
