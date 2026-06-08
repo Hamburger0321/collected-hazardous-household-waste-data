@@ -7,3 +7,11 @@ The redistributable self-collected subset of HW-Dataset has been deposited in Ze
 This GitHub repository provides the dataset documentation, category definitions, annotation format, split files, and configuration files used in the associated study.
 
 The complete HW-Dataset used in the manuscript contains images from multiple sources, including selected public HGI-30 images, author-collected real-scene images, and web-collected images. Due to licensing and copyright restrictions, third-party public dataset images and web-collected images without explicit redistribution permission are not redistributed in this repository. Users should obtain those images from their original sources according to their license terms.
+
+Due to licensing and copyright restrictions, third-party public dataset images are not redistributed in this repository or the Zenodo archive. Users should obtain these datasets from their original sources according to the corresponding license terms.
+
+- HGI-30 dataset: [https://doi.org/10.5281/zenodo.4646698]
+  - Usage in this study: selected samples were integrated into HW-Dataset.
+
+- TrashCan dataset: [https://www.kaggle.com/datasets/mexwell/trashcan-1-0?select=dataset]
+  - Usage in this study: used only for external-domain generalization evaluation.
